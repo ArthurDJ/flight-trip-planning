@@ -55,10 +55,10 @@ Fare flexibility is decided by a break-even test, not a rate. With a refundable 
 
 # Example prompts
 
-- "Booking Vancouver to Beijing for my wife. Standard is $501 with credit on cancel, Latitude is $657 refundable. About a 25% chance her visa is late, and we're moving to Germany. Which fare?"
+- "Booking Vancouver to Tokyo for my friend Elena. Standard is $501 with credit on cancel, Latitude is $657 refundable. About a 25% chance her visa is late, and she's moving to Spain. Which fare?"
 - "Is a 75-minute connection in Toronto OK going Saskatoon to Chicago on one Air Canada ticket?"
 - "need a flight SFO to LAX next friday morning, carry-on only, just something reasonable"
-- "We're 2 adults and 2 kids with 4 checked bags, Toronto to Cancún. Which of these three options is really cheapest?"
+- "Booking for friends, 2 adults and 2 kids with 4 checked bags, Toronto to Cancún. Which of these three options is really cheapest?"
 - "Another agent prepared this flight plan. Please check it before I book."
 
 # Try in Claude Code, Claude.ai, and the API
