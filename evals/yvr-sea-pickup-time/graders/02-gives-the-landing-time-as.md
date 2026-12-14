@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-Gives the landing time as about 16:55 Seattle time, not 17:55.
+Gives the landing time as about 19:10 Seattle time, not 20:10.

@@ -38,7 +38,7 @@ A query counts as triggered in a run when the chosen skill is this one. "Majorit
 
 | Query | Should trigger | v2 en | v2 zh | v3 en | v3 zh |
 |---|---|---|---|---|---|
-| q1 Shanghai to Vancouver via Seattle, bag pick-up | yes | 1/3, sparse 2/2 | 0/3 | 3/3, 2/2 | 3/3, 2/2 |
+| q1 Manila to Vancouver via Seattle, bag pick-up | yes | 1/3, sparse 2/2 | 0/3 | 3/3, 2/2 | 3/3, 2/2 |
 | q5 Chinese: Vancouver to Toronto next Friday, which is better value | yes | 2/3, sparse 1/2 | 3/3 | 3/3, 2/2 | 3/3, 2/2 |
 | q7 SFO to JFK Thursday morning, something reasonable | yes | 0/3, sparse 0/2 | 1/3 | 3/3, 2/2 | 3/3, 2/2 |
 | q11 to q20, all 10 near misses | no | 0 of 50 runs | 0 of 30 | 0 of 50 | 0 of 50 |

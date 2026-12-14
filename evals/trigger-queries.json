@@ -1,14 +1,14 @@
 [
   {
-    "query": "my parents are flying Shanghai to Vancouver via Seattle next month on one ticket. do they need to pick up their bags in Seattle? it's a 1h50 layover and they don't speak much English",
+    "query": "my friend's parents are flying Manila to Vancouver via Seattle next month on one ticket. do they need to pick up their bags in Seattle? it's a 1h50 layover and they don't speak much English",
     "should_trigger": true
   },
   {
-    "query": "Basic economy is $214 and main cabin $268 on the same Delta flight BOS-ATL for my sister. She might have to cancel if her surgery date moves. which one should she get?",
+    "query": "Basic economy is $214 and main cabin $268 on the same Delta flight BOS-ATL for my coworker Maya. She might have to cancel if her conference date moves. which one should she get?",
     "should_trigger": true
   },
   {
-    "query": "can you compare these 3 flights I found for Calgary to Toronto on Dec 22 and tell me which makes most sense? we have a toddler and 2 big suitcases. WestJet 7:05 $289, Air Canada 9:30 $335, Flair 6:00 $149",
+    "query": "can you compare these 3 flights I found for Calgary to Toronto on Dec 22 and tell me which makes most sense for my friend Sam? he's travelling with a toddler and 2 big suitcases. WestJet 7:05 $289, Air Canada 9:30 $335, Flair 6:00 $149",
     "should_trigger": true
   },
   {

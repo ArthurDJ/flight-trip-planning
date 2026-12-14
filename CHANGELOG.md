@@ -7,6 +7,7 @@ Repository only; the skills are unchanged, so `metadata.version` stays 3.0.0.
 - GitHub Actions (`.github/workflows/ci.yml`) runs `check_parity.py` and `validate_skills.py` on pull requests and pushes to `main`.
 - Issue forms (rule out of date, triggering problem, bug or feature request) and a pull request template with the en/zh, source, changelog, version and eval checklist.
 - README: "Contributing" section, in all three languages.
+- Example prompts in the READMEs and evals now use fictional travellers, routes and dates; graders and expected outcomes updated to match (YVR–SEA landing 19:10 Seattle time; break-even amounts and 25% unchanged).
 
 ## 3.0.0 — 2026-11-01
 
